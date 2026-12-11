@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# DICES CSVs are ~80MB; refetch with scripts/fetch_data.sh
+data/raw/
+
+# large intermediates
+data/activations/
+*.npy
+logs/
